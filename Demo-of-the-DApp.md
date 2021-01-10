@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/22610163/104135136-21636680-539f-11eb-8784-a0fe085b2f93.png">
+  <img src="https://user-images.githubusercontent.com/22610163/104135305-7fdd1480-53a0-11eb-9491-d0eb58b075ef.png">
 </p>
 
 **4.)** Stake Dai token (Give the amount, enter "STAKING!" button and then refresh the page):
