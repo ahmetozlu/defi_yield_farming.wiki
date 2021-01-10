@@ -6,7 +6,7 @@
   <img src="https://user-images.githubusercontent.com/22610163/104135020-6e930880-539e-11eb-9193-adab1edaa558.png">
 </p>
 
-**2.)** Copy the private key of the second account (first account is deploy-er of the DApp, second account is the user of the DAPP):
+**2.)** Copy the private key of the second account (first account is deploy-er of the DApp, second account is the user of the DApp):
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/22610163/104135113-f547e580-539e-11eb-8c23-6cddbf9e8408.png">
