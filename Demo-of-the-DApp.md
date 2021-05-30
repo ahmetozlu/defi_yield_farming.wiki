@@ -1,4 +1,4 @@
-# DEMO
+# STEP BY STEP
 
 **1.)** Deploy our smart contract to the Ethereum blockchain.
 
