@@ -48,7 +48,7 @@
   <img src="https://user-images.githubusercontent.com/22610163/104135239-fdeceb80-539f-11eb-906e-8ddedbdeb8bf.png">
 </p>
 
-**7.)** Click "un-stake" button to get your Dai token back
+**7.)** Click "un-stake" button to get your Dai token back.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/22610163/104135255-2543b880-53a0-11eb-9385-560a6c553a7a.png">
